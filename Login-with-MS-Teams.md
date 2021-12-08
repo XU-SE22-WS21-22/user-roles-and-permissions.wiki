@@ -18,5 +18,8 @@
 - profile: for profile information 
 - offline_access
 
+[Token](https://login.microsoftonline.com/{tenant}/v2.0/.well-known/openid-configuration.)
+token: organization or organization id
+
 
 
