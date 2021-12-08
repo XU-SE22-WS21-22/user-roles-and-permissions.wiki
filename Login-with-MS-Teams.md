@@ -5,3 +5,7 @@
 [Quickstart: Add sign-in with Microsoft to a Java web app](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-v2-java-webapp)
 
 [Authentication vs. authorization](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-vs-authorization)
+
+[Migrieren von Anwendungen zur Microsoft Authentication Library (MSAL)](https://docs.microsoft.com/de-de/azure/active-directory/develop/msal-migration)
+
+[Microsoft identity platform and Graph SDK for Java developers](https://www.youtube.com/watch?v=1hQ0uhP9kcE)
