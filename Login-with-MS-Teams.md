@@ -11,3 +11,12 @@
 [Microsoft identity platform and Graph SDK for Java developers](https://www.youtube.com/watch?v=1hQ0uhP9kcE)
 
 [Scenario: Web app that signs in users](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-web-app-sign-user-overview?tabs=java)
+
+
+#scopes openid
+- for initial log in and permissions
+- profile: for profile information 
+- offline_access
+
+
+
