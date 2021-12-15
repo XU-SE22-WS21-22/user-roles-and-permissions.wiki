@@ -1,1 +1,1 @@
-List of Roles and Permissions
+We will store the permissions via their group identifier and roles specifications divided by two colons. Example: user::edit
